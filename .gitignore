@@ -16,6 +16,9 @@ stopserver
 reboot_called
 atupdate
 
+# ignore GJC agent workflow state/scratch (local only)
+.gjc/
+
 # ignore config, but not subdirs
 !config/*/
 config/*
