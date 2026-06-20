@@ -1756,6 +1756,7 @@
 #include "code\modules\clothing\under\shorts.dm"
 #include "code\modules\clothing\under\skirts.dm"
 #include "code\modules\clothing\under\syndicate.dm"
+#include "code\modules\clothing\under\anime_d2k5.dm"
 #include "code\modules\clothing\under\accessories\_accessory.dm"
 #include "code\modules\clothing\under\accessories\arm_guards.dm"
 #include "code\modules\clothing\under\accessories\armband.dm"
