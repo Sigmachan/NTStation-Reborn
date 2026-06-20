@@ -1039,6 +1039,7 @@
 #include "code\game\objects\items\devices\gps.dm"
 #include "code\game\objects\items\devices\hacktool.dm"
 #include "code\game\objects\items\devices\harmonica.dm"
+#include "code\game\objects\items\devices\voicebox_d2k5.dm"
 #include "code\game\objects\items\devices\holowarrant.dm"
 #include "code\game\objects\items\devices\inducer.dm"
 #include "code\game\objects\items\devices\lightreplacer.dm"
