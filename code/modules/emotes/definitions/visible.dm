@@ -336,3 +336,13 @@
 /singleton/emote/visible/tilt
 	key = "tilt"
 	emote_message_3p = "USER tilts USER_THEIR head."
+
+/singleton/emote/visible/flip
+	key = "flip"
+	check_restraints = TRUE
+	emote_message_3p = "USER does a flip!"
+	emote_message_1p = "You do a flip!"
+
+/singleton/emote/visible/flip/do_extra(mob/user)
+	if(istype(user))
+		user.spin(1 SECONDS, 0.1 SECONDS)
