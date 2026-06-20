@@ -7,3 +7,25 @@
 /obj/item/reagent_containers/food/drinks/milk/penismilk
 	name = "dubious milk"
 	desc = "A carton of suspiciously thick white liquid. It came from a farm, probably. The label has been scratched off."
+// The Buttbuster — d2k5's monstrous joke burger (32x64 sprite extracted from d2k5 buttbuster.dmi).
+/obj/item/reagent_containers/food/snacks/superbiteburger/buttbuster
+	name = "The Buttbuster"
+	desc = "Merely looking at this monstrosity makes you feel like you're having a heart attack."
+	icon = 'icons/obj/d2k5_buttbuster_nt.dmi'
+	icon_state = "buttbuster"
+	center_of_mass = "x=16;y=16"
+	nutriment_desc = list("regret" = 10, "buns" = 10)
+	nutriment_amt = 60
+	volume = 240
+	bitesize = 20
+
+/singleton/cooking_recipe/buttbuster
+	required_reagents = list(
+		/datum/reagent/sodiumchloride = 5,
+		/datum/reagent/blackpepper = 5
+	)
+	required_items = list(
+		/obj/item/reagent_containers/food/snacks/superbiteburger,
+		/obj/item/reagent_containers/food/snacks/superbiteburger
+	)
+	result_path = /obj/item/reagent_containers/food/snacks/superbiteburger/buttbuster
