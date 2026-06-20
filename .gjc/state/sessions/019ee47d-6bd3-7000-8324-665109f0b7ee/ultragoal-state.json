@@ -1,0 +1,92 @@
+{
+  "skill": "ultragoal",
+  "status": "active",
+  "current_phase": "active",
+  "active": true,
+  "goals": [
+    {
+      "id": "G001",
+      "title": "Pregnancy mechanic",
+      "status": "active"
+    },
+    {
+      "id": "G002",
+      "title": "Joke and gross gimmick items",
+      "status": "pending"
+    },
+    {
+      "id": "G003",
+      "title": "Cute cosmetic head pack",
+      "status": "pending"
+    },
+    {
+      "id": "G004",
+      "title": "Anime and outfit cosmetic pack",
+      "status": "pending"
+    },
+    {
+      "id": "G005",
+      "title": "Fursuit pack",
+      "status": "pending"
+    },
+    {
+      "id": "G006",
+      "title": "Shoes and stockings pack",
+      "status": "pending"
+    },
+    {
+      "id": "G007",
+      "title": "Collectable hats pack",
+      "status": "pending"
+    },
+    {
+      "id": "G008",
+      "title": "Voice barks audio",
+      "status": "pending"
+    }
+  ],
+  "counts": {
+    "pending": 7,
+    "active": 1,
+    "complete": 0,
+    "failed": 0,
+    "blocked": 0,
+    "review_blocked": 0,
+    "superseded": 0
+  },
+  "ledger_path": "/home/sigmachan/dev/Baystation12/.gjc/ultragoal/ledger.jsonl",
+  "brief_path": "/home/sigmachan/dev/Baystation12/.gjc/ultragoal/brief.md",
+  "goals_path": "/home/sigmachan/dev/Baystation12/.gjc/ultragoal/goals.json",
+  "version": 2,
+  "updated_at": "2026-06-20T13:33:17.568Z",
+  "receipt": {
+    "version": 1,
+    "skill": "ultragoal",
+    "owner": "gjc-runtime",
+    "command": "gjc ultragoal (reconcile)",
+    "state_path": "/home/sigmachan/dev/Baystation12/.gjc/state/sessions/019ee47d-6bd3-7000-8324-665109f0b7ee/skill-active-state.json",
+    "storage_path": "/home/sigmachan/dev/Baystation12/.gjc/state/sessions/019ee47d-6bd3-7000-8324-665109f0b7ee/ultragoal-state.json",
+    "mutated_at": "2026-06-20T13:33:17.568Z",
+    "fresh_until": "2026-06-20T14:03:17.568Z",
+    "status": "fresh",
+    "mutation_id": "ultragoal:reconcile:2026-06-20T13:33:17.568Z",
+    "verb": "reconcile",
+    "forced": true,
+    "from_phase": "active",
+    "to_phase": "active",
+    "content_sha256": {
+      "algorithm": "sha256",
+      "value": "49a4627223e661df8673a82ee8a2d5d5aa13608551a852d45952531d7bdc2348",
+      "covered_path": "/home/sigmachan/dev/Baystation12/.gjc/state/sessions/019ee47d-6bd3-7000-8324-665109f0b7ee/ultragoal-state.json",
+      "computed_at": "2026-06-20T13:33:17.569Z"
+    }
+  },
+  "session_id": "019ee47d-6bd3-7000-8324-665109f0b7ee",
+  "active_goal_id": "G001",
+  "gjc_objective": "Complete the durable ultragoal plan in .gjc/ultragoal/goals.json, including later accepted/appended stories, under the original brief constraints; use .gjc/ultragoal/ledger.jsonl as the audit trail.",
+  "latestLedgerEvent": {
+    "event": "goal_started",
+    "goalId": "G001",
+    "timestamp": "2026-06-20T13:10:45.665Z"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "goal_mode_request",
+  "source": "ultragoal",
+  "objective": "Complete the durable ultragoal plan in .gjc/ultragoal/goals.json, including later accepted/appended stories, under the original brief constraints; use .gjc/ultragoal/ledger.jsonl as the audit trail.",
+  "createdAt": "2026-06-20T13:10:35.452Z",
+  "goalsPath": "/home/sigmachan/dev/Baystation12/.gjc/ultragoal/goals.json",
+  "sessionId": "019ee47d-6bd3-7000-8324-665109f0b7ee"
+}

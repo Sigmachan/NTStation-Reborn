@@ -346,3 +346,19 @@
 /singleton/emote/visible/flip/do_extra(mob/user)
 	if(istype(user))
 		user.spin(1 SECONDS, 0.1 SECONDS)
+
+/singleton/emote/visible/sex
+	key = "sex"
+	check_restraints = TRUE
+	emote_message_3p_target = "USER gyrates lewdly at TARGET."
+	emote_message_3p = "USER gyrates lewdly."
+
+/singleton/emote/visible/milk
+	key = "milk"
+	emote_message_3p_target = "USER makes a crude milking gesture at TARGET."
+	emote_message_3p = "USER makes a crude milking gesture."
+
+/singleton/emote/visible/fap
+	key = "fap"
+	check_restraints = TRUE
+	emote_message_3p = "USER makes a lewd hand gesture."
