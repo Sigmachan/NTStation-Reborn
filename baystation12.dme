@@ -1266,6 +1266,7 @@
 #include "code\game\objects\structures\ai_decoy.dm"
 #include "code\game\objects\structures\banner.dm"
 #include "code\game\objects\structures\barricade.dm"
+#include "code\game\objects\structures\ballot_box.dm"
 #include "code\game\objects\structures\sandbags.dm"
 #include "code\game\objects\structures\barsign.dm"
 #include "code\game\objects\structures\bedsheet_bin.dm"

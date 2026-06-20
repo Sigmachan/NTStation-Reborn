@@ -135,6 +135,7 @@
 	. += new/datum/stack_recipe/beehive_assembly(src)
 	. += new/datum/stack_recipe/beehive_frame(src)
 	. += new/datum/stack_recipe/furniture/bookcase(src)
+	. += new/datum/stack_recipe/ballot_box(src)
 	. += new/datum/stack_recipe/weapon_frame(src)
 	. += new/datum/stack_recipe/stick(src)
 	. += new/datum/stack_recipe/noticeboard(src)
