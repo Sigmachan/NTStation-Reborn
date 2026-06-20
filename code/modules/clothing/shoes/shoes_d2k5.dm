@@ -42,3 +42,13 @@
 	name = "boots with black stockings"
 	desc = "Sturdy boots worn over black stockings."
 	icon_state = "boots_wstockings"
+
+/obj/item/clothing/shoes/d2k5/reaperboots
+	name = "reaper boots"
+	desc = "Dark boots for the discerning harvester of souls."
+	icon_state = "reaperboots"
+
+/obj/item/clothing/shoes/d2k5/jagboots
+	name = "brown shoes with pink and black stockings"
+	desc = "Brown shoes worn over striped pink and black stockings."
+	icon_state = "jagboots"

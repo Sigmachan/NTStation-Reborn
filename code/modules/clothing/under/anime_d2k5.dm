@@ -3,7 +3,9 @@
  * Inventory sprites: icons/obj/clothing/obj_under_nt.dmi
  * Worn sprites:      icons/mob/onmob/onmob_under_nt.dmi
  *
- * Missing from d2k5 sprite sheets (skipped): nyu, kenshiro, haruko
+ * nyu, kenshiro: no sprite data exists anywhere in d2k5 (spriteless/broken in source).
+ * haruko: ported as a suit costume (Haruko's Vespa Gear) in costume_d2k5.dm using the
+ *         haruko_vespasuit sprite that does exist in d2k5's suit sheet.
  */
 
 /obj/item/clothing/under/anime

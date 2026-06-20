@@ -3,7 +3,8 @@
  * Inventory sprites: icons/obj/clothing/obj_suit_nt.dmi
  * Worn sprites:      icons/mob/onmob/onmob_suit_nt.dmi
  *
- * Skipped (no sprite data in d2k5 sheets): fursuit (base), xenosuit, lxmsuit, xenosciencesuit
+ * lxmsuit (Xenomorph Maid) worn sprite sourced from icons/mob/alien.dmi (lxmaid).
+ * Still skipped (no sprite data anywhere in d2k5): xenosuit, xenosciencesuit (xenobiosuit).
  */
 
 /obj/item/clothing/suit/fursuit
@@ -20,7 +21,13 @@
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 
 /obj/item/clothing/suit/fursuit/narky
-	name = "giant furfag suit"
-	desc = "You are the bringer of fur faggotry."
+	name = "giant fursuit"
+	desc = "You are the bringer of maximum fluff."
 	icon_state = "narkysuit"
 	item_state = "narkysuit"
+
+/obj/item/clothing/suit/fursuit/lxmsuit
+	name = "xenomorph maid costume"
+	desc = "A plush xenomorph costume, complete with a frilly maid apron. Service with a hiss."
+	icon_state = "lxmsuit"
+	item_state = "lxmsuit"
