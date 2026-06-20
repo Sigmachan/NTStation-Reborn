@@ -125,7 +125,7 @@
 	slot = slot_wear_suit
 
 /datum/gear/costume_d2k5/giant_fursuit
-	display_name = "giant fursuit"
+	display_name = "giant furfag suit"
 	path = /obj/item/clothing/suit/fursuit/narky
 	slot = slot_wear_suit
 

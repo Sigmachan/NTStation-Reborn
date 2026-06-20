@@ -7,6 +7,30 @@
 /obj/item/reagent_containers/food/drinks/milk/penismilk
 	name = "dubious milk"
 	desc = "A carton of suspiciously thick white liquid. It came from a farm, probably. The label has been scratched off."
+
+// faggot — the actual British meat dish (sprite from d2k5 food.dmi). Kept under the original name.
+/obj/item/reagent_containers/food/snacks/faggot
+	name = "faggot"
+	desc = "A great meal all round. Not a cord of wood."
+	icon = 'icons/obj/d2k5_food_nt.dmi'
+	icon_state = "faggot"
+	filling_color = "#6b3d2b"
+	center_of_mass = "x=16;y=10"
+	nutriment_desc = list("meat" = 3)
+	nutriment_amt = 3
+	bitesize = 2
+
+// Dong-pocket — gross gag pastry, same lineage as the dubious burger.
+/obj/item/reagent_containers/food/snacks/dongpocket
+	name = "Dong-pocket"
+	desc = "The food of choice for the extra-seasoned traitor."
+	icon = 'icons/obj/d2k5_food_nt.dmi'
+	icon_state = "dongpocket"
+	filling_color = "#c9a063"
+	center_of_mass = "x=16;y=10"
+	nutriment_desc = list("dubious filling" = 3)
+	nutriment_amt = 4
+	bitesize = 2
 // The Buttbuster — d2k5's monstrous joke burger (32x64 sprite extracted from d2k5 buttbuster.dmi).
 /obj/item/reagent_containers/food/snacks/superbiteburger/buttbuster
 	name = "The Buttbuster"

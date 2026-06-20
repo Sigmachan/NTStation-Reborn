@@ -21,8 +21,8 @@
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 
 /obj/item/clothing/suit/fursuit/narky
-	name = "giant fursuit"
-	desc = "You are the bringer of maximum fluff."
+	name = "giant furfag suit"
+	desc = "You are the bringer of fur faggotry."
 	icon_state = "narkysuit"
 	item_state = "narkysuit"
 
