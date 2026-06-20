@@ -137,8 +137,10 @@
 	/// Fold-out sound.
 	var/foldout = 'sound/weapons/guns/interaction/stock_out.ogg'
 
+/obj/item/gun/var/serial_number
 /obj/item/gun/Initialize()
 	. = ..()
+	serial_number = "[pick("AM", "NT", "HC", "XR", "KP", "GV")]-[rand(100000, 999999)]"
 	for(var/i in 1 to length(firemodes))
 		firemodes[i] = new /datum/firemode(src, firemodes[i])
 
@@ -625,6 +627,8 @@
 	if(has_safety)
 		to_chat(user, "The safety is [safety() ? "on" : "off"].")
 	last_safety_check = world.time
+	if(serial_number)
+		to_chat(user, "The serial number reads <b>[serial_number]</b>.")
 
 /obj/item/gun/proc/toggle_stock(mob/user)
 	if (!foldable)
