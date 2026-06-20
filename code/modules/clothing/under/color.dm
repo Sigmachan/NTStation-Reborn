@@ -75,3 +75,44 @@
 /obj/item/clothing/under/color/brown
 	name = "brown jumpsuit"
 	color = "#c08720"
+
+// NTStation: additional colours ported from d2k5
+/obj/item/clothing/under/color/lightblue
+	name = "light blue jumpsuit"
+	color = "#6a9fdb"
+
+/obj/item/clothing/under/color/aqua
+	name = "aqua jumpsuit"
+	color = "#5fd0c0"
+
+/obj/item/clothing/under/color/darkblue
+	name = "dark blue jumpsuit"
+	color = "#1f2f6e"
+
+/obj/item/clothing/under/color/lightred
+	name = "light red jumpsuit"
+	color = "#ff6f6f"
+
+/obj/item/clothing/under/color/darkred
+	name = "dark red jumpsuit"
+	color = "#7a1414"
+
+/obj/item/clothing/under/color/maroon
+	name = "maroon jumpsuit"
+	color = "#5e1f1f"
+
+/obj/item/clothing/under/color/lightgreen
+	name = "light green jumpsuit"
+	color = "#8fd98f"
+
+/obj/item/clothing/under/color/yellowgreen
+	name = "yellow-green jumpsuit"
+	color = "#9fd13a"
+
+/obj/item/clothing/under/color/lightbrown
+	name = "light brown jumpsuit"
+	color = "#b08d5a"
+
+/obj/item/clothing/under/color/purple
+	name = "purple jumpsuit"
+	color = "#6a1fae"
