@@ -80,6 +80,7 @@
 		handle_stamina()
 
 		handle_medical_side_effects()
+		handle_pregnancy()
 
 	if(!handle_some_updates())
 		return											//We go ahead and process them 5 times for HUD images and other stuff though.
